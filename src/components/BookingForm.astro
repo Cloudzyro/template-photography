@@ -4,7 +4,7 @@
 import { site, booking } from "../data/site";
 
 const endpoint = import.meta.env.PUBLIC_FORM_ENDPOINT ?? "";
-const subject = `Booking inquiry for ${site.name}`;
+const subject = `Booking enquiry for ${site.name}`;
 ---
 
 <form
@@ -55,10 +55,10 @@ const subject = `Booking inquiry for ${site.name}`;
       <span>Budget <small>(optional)</small></span>
       <select name="budget">
         <option value="">Choose one</option>
-        <option>Under $500</option>
-        <option>$500 to $1,500</option>
-        <option>$1,500 to $3,000</option>
-        <option>Over $3,000</option>
+        <option>Under £500</option>
+        <option>£500 to £1,500</option>
+        <option>£1,500 to £3,000</option>
+        <option>Over £3,000</option>
       </select>
     </label>
   </div>
@@ -66,12 +66,12 @@ const subject = `Booking inquiry for ${site.name}`;
     <span>Tell me about your project</span>
     <textarea name="message" rows="6" required></textarea>
   </label>
-  <button class="btn btn-solid" type="submit">Send inquiry</button>
+  <button class="btn btn-solid" type="submit">Send enquiry</button>
   <p class="status" role="status" aria-live="polite"></p>
 </form>
 
 <script>
-  // Preselect the session type when arriving from a service's Inquire button.
+  // Preselect the session type when arriving from a service's Enquire button.
   const type = new URLSearchParams(location.search).get("type");
   const select = document.getElementById("session-type") as HTMLSelectElement | null;
   if (type && select && [...select.options].some((o) => o.value === type)) select.value = type;
@@ -99,7 +99,7 @@ const subject = `Booking inquiry for ${site.name}`;
         const res = await fetch(endpoint, { method: "POST", body: data, headers: { Accept: "application/json" } });
         if (!res.ok) throw new Error(String(res.status));
         form.reset();
-        status.textContent = "Thank you. Your inquiry is on its way, and I'll reply within two working days.";
+        status.textContent = "Thank you. Your enquiry is on its way, and I'll reply within two working days.";
       } catch {
         status.innerHTML = "";
         status.append("Sorry, that didn't send. Please email ");

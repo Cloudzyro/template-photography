@@ -1,4 +1,4 @@
-# Maren Ashby: photography portfolio template
+# Isla Penrose: photography portfolio template
 
 A minimal, editorial photography portfolio and photography website template with full-bleed galleries, a keyboard-friendly lightbox, services and pricing, and a booking inquiry form. Built with Astro as a fully static site.
 
@@ -13,8 +13,8 @@ A minimal, editorial photography portfolio and photography website template with
 - Lightbox built on the native dialog element: opens from keyboard or mouse, Left and Right arrow keys (plus Home and End) move between photos, Escape closes, focus stays inside while it's open and returns to the photo you opened, visible counter and captions, swipe on touch screens, neighbors preloaded
 - Astro image optimization: every photo is resized into several WebP widths with `srcset`, and the lightbox loads a large optimized version
 - About page with selected clients
-- Services and pricing page with a short FAQ; each Inquire button preselects the session type on the booking form
-- Booking inquiry form that works without a server
+- Services and pricing page with a short FAQ; each Enquire button preselects the session type on the booking form
+- Booking enquiry form that works without a server
 - Light and dark themes that follow the visitor's system setting
 - Open Graph tags (each collection shares its own cover), structured data, sitemap, robots.txt and favicon
 - Responsive down to 360px, visible focus styles and reduced motion respected
